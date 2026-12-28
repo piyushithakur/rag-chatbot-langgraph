@@ -1,0 +1,796 @@
+KNOWLEDGE BASE: ARTIFICIAL INTELLIGENCE AND RAG-BASED CHATBOT SYSTEMS
+
+SECTION 1: ARTIFICIAL INTELLIGENCE
+
+1.1 What is Artificial Intelligence? Artificial Intelligence, commonly
+called AI, is a field of computer science concerned with building
+systems that perform tasks that normally require human intelligence.
+These tasks can include understanding language, recognizing images,
+identifying patterns, making predictions, solving problems, and
+supporting decisions.
+
+An AI system receives input, processes that input using rules or learned
+patterns, and produces an output. For example, a voice assistant
+receives spoken words, converts them into a form it can process,
+identifies the user’s request, and responds. An image recognition system
+receives an image and predicts which objects may be present.
+
+AI does not mean that a computer thinks or understands in exactly the
+same way as a human. AI systems use algorithms, data, mathematical
+models, and computing resources to produce useful results.
+
+1.2 Main categories of AI Artificial Narrow Intelligence, also called
+narrow AI, is designed to perform a limited set of tasks. Examples
+include spam filters, recommendation systems, navigation applications,
+and speech recognition tools. A system that recommends films is not
+automatically capable of diagnosing a machine fault or writing legal
+contracts.
+
+Artificial General Intelligence is a proposed form of AI that would be
+able to learn and perform a broad range of intellectual tasks at a level
+comparable to human capability. It is a research concept, not a
+description of ordinary task-specific AI applications.
+
+Artificial Superintelligence is a hypothetical concept describing an AI
+system whose capabilities would exceed human intelligence across many
+areas. It is not an established everyday technology.
+
+1.3 Common AI applications AI is used in healthcare to help analyze
+medical images and organize information. In banking, it can support
+fraud detection, document processing, and customer-service automation.
+In transportation, it can help estimate travel times and identify
+routes. In education, it can support personalized learning and provide
+explanations. In online services, recommendation systems use patterns in
+user activity to suggest relevant content.
+
+These applications have different risks and requirements. A
+recommendation system may tolerate an imperfect suggestion, while a
+system used in a high-stakes decision requires stronger validation,
+oversight, and safeguards.
+
+1.4 AI, machine learning, and deep learning AI is the broad field.
+Machine learning is one approach within AI in which a model learns
+patterns from examples rather than relying only on manually written
+rules. Deep learning is a branch of machine learning that uses neural
+networks with multiple layers to learn complex patterns.
+
+A useful relationship is: Artificial Intelligence contains Machine
+Learning, and Machine Learning contains Deep Learning.
+
+Not every AI system uses machine learning, and not every
+machine-learning model is a deep-learning model.
+
+SECTION 2: MACHINE LEARNING
+
+2.1 What is Machine Learning? Machine Learning, or ML, is a method of
+building computer systems that learn relationships from data. A model is
+trained using examples. During training, the model adjusts internal
+parameters to reduce the difference between its predictions and the
+expected results.
+
+For example, a model can be trained on historical house data containing
+features such as area, number of rooms, and location, along with the
+known selling price. After training, it can estimate the price of a
+house it has not seen before. The estimate is a prediction, not a
+guarantee.
+
+2.2 Supervised learning Supervised learning uses labeled examples. Each
+training example contains input data and a target answer.
+
+Classification predicts a category. Examples include classifying an
+email as spam or not spam, or predicting whether a transaction may be
+fraudulent.
+
+Regression predicts a numerical value. Examples include estimating house
+prices, delivery times, or electricity demand.
+
+The model learns a mapping from input features to target values. Its
+performance is evaluated using data that was not used to train it.
+
+2.3 Unsupervised learning Unsupervised learning works with data that
+does not have a supplied target label for every example. The objective
+is to discover structure or patterns.
+
+Clustering groups similar examples. A business might group customers
+according to purchasing patterns. Dimensionality reduction represents
+data using fewer variables while attempting to preserve useful
+structure. These methods can support exploration, visualization, and
+preprocessing.
+
+A cluster is a mathematical grouping; it does not automatically explain
+why the members belong together. Human interpretation and validation are
+still important.
+
+2.4 Reinforcement learning Reinforcement learning involves an agent that
+interacts with an environment. The agent takes an action, receives
+feedback in the form of a reward or penalty, and learns a strategy for
+choosing actions. The goal is to maximize long-term reward.
+
+Examples used in research include game-playing agents, robotics, and
+resource allocation. The quality of the learned behavior depends heavily
+on how the environment and reward are designed.
+
+2.5 Training, validation, and test data A dataset is often divided into
+three parts. The training set is used to fit model parameters. The
+validation set helps compare approaches and tune settings. The test set
+is held back for a final evaluation of how well the selected model
+performs on unseen data.
+
+Using the test set repeatedly while making design decisions can make the
+final evaluation misleading. Data leakage occurs when information that
+would not legitimately be available at prediction time influences
+training or evaluation.
+
+2.6 Overfitting and underfitting Overfitting happens when a model learns
+details or noise in its training examples too closely and performs
+poorly on new data. Underfitting happens when a model is too simple or
+insufficiently trained to capture important patterns, resulting in poor
+performance even on training data.
+
+Common ways to reduce overfitting include collecting more representative
+data, using regularization, simplifying the model, applying appropriate
+validation, and stopping training when validation performance stops
+improving.
+
+SECTION 3: DEEP LEARNING AND NEURAL NETWORKS
+
+3.1 What is Deep Learning? Deep Learning is a machine-learning approach
+based on neural networks containing multiple layers. These layers
+transform input data into increasingly useful internal representations.
+Deep learning is widely used in image recognition, speech processing,
+language technologies, and other tasks involving complex patterns.
+
+3.2 Basic structure of a neural network A basic neural network contains
+an input layer, one or more hidden layers, and an output layer. The
+input layer receives features. Hidden layers perform calculations and
+transformations. The output layer produces a prediction, score, or
+category.
+
+A neuron receives numerical inputs, multiplies them by weights, adds a
+bias, and applies an activation function. A simplified expression is:
+
+z = (w1x1) + (w2x2) + … + (wn*xn) + b output = activation(z)
+
+Here, x values are inputs, w values are weights, b is a bias, and z is
+the weighted sum before activation.
+
+3.3 Weights and biases Weights control how strongly input values
+influence a neuron’s calculation. Biases allow a neuron to shift its
+activation independently of the input values. Training adjusts weights
+and biases so that the network’s predictions become more useful for the
+task.
+
+3.4 Activation functions An activation function transforms a neuron’s
+weighted sum. ReLU returns zero for negative inputs and returns the
+input itself for positive inputs. Sigmoid maps values into a range
+between zero and one and is often used for binary probability outputs.
+Softmax converts a set of scores into values that sum to one, commonly
+for multi-class classification.
+
+The appropriate activation depends on the network architecture and task.
+Activation functions help neural networks represent non-linear
+relationships.
+
+3.5 Loss functions and optimizers A loss function measures how different
+a model’s prediction is from the target. The training process attempts
+to reduce this loss. For regression, mean squared error is one common
+loss. For classification, cross-entropy is commonly used.
+
+An optimizer updates model parameters using information from gradients.
+Gradient descent is a basic optimization method. Adam is a widely used
+optimizer that adapts parameter updates using estimates of gradient
+averages and squared gradients.
+
+A lower training loss does not automatically mean that a model
+generalizes well. Validation performance must also be considered.
+
+3.6 Epochs, batches, and learning rate An epoch is one complete pass
+through the training dataset. A batch is a subset of training examples
+processed together. The batch size determines how many examples
+contribute to one parameter update.
+
+The learning rate controls the size of parameter updates. If it is too
+high, training may become unstable or fail to converge. If it is too
+low, training may be very slow or become stuck making little progress.
+Learning-rate schedules change the learning rate during training.
+
+SECTION 4: NATURAL LANGUAGE PROCESSING
+
+4.1 What is NLP? Natural Language Processing, or NLP, is a field of AI
+concerned with enabling computers to process human language. NLP tasks
+include text classification, translation, sentiment analysis,
+information extraction, question answering, summarization, and
+speech-related language processing.
+
+Human language is complex because words can have multiple meanings,
+context changes interpretation, and people use different writing styles.
+NLP systems use linguistic methods and statistical or neural models to
+handle these challenges.
+
+4.2 Tokenization Tokenization divides text into smaller units called
+tokens. Depending on the tokenizer, a token may be a word, part of a
+word, punctuation, or another text unit.
+
+For example, the sentence “RAG retrieves useful information” may be
+divided into tokens corresponding to its words and punctuation. Modern
+language models often use subword tokenization, which can represent
+uncommon words as smaller pieces.
+
+Tokenization matters because language models process token IDs rather
+than raw sentences directly. Token counts also affect context limits and
+processing cost.
+
+4.3 Stemming and lemmatization Stemming reduces words by removing or
+modifying endings using simple rules. It may produce a shortened form
+that is not a valid dictionary word.
+
+Lemmatization attempts to return a word to its dictionary base form
+using linguistic information. For example, forms such as “running” and
+“ran” may be mapped to the lemma “run” when the context is identified
+correctly.
+
+Stemming is often faster, while lemmatization can be more linguistically
+accurate but may require more processing.
+
+4.4 Named Entity Recognition Named Entity Recognition, or NER,
+identifies named items in text and classifies them into categories such
+as person, organization, location, date, or product. For example, in the
+sentence “Qdrant stores vectors,” an NER system may identify Qdrant as
+an organization or product name depending on its label set.
+
+NER is useful for extracting structured information from unstructured
+text, but its accuracy depends on the model, language, domain, and
+context.
+
+4.5 Text embeddings A text embedding is a numerical representation of
+text. An embedding model maps a sentence, paragraph, or other text unit
+to a vector of numbers. Texts with related meanings may have vectors
+that are close under a chosen similarity or distance measure.
+
+Embeddings make semantic search possible. Instead of searching only for
+exact matching words, a system can retrieve text that is conceptually
+related to a user’s question.
+
+An embedding is not a complete explanation of the text. It is a
+representation designed for comparison and downstream tasks.
+
+SECTION 5: LARGE LANGUAGE MODELS
+
+5.1 What is an LLM? A Large Language Model, or LLM, is a neural network
+trained on large collections of text and other data to process and
+generate language. Many modern LLMs use the Transformer architecture.
+
+An LLM can answer questions, summarize text, draft content, explain
+concepts, and assist with coding. Its output is generated from learned
+patterns and the context supplied during a conversation. It can still
+produce incorrect or unsupported statements.
+
+5.2 Transformer architecture The Transformer is a neural-network
+architecture that uses attention mechanisms to process sequences.
+Self-attention allows a model to weigh relationships between tokens in
+the input. This helps the model use context when processing language.
+
+Transformers commonly include multiple layers that combine attention and
+feed-forward computations. Positional information is also needed so that
+the model can represent token order.
+
+5.3 How text generation works A language model generates text by
+predicting likely next tokens based on the preceding context. It
+repeatedly selects or samples a next token and adds it to the sequence
+until a stopping condition is reached.
+
+Generation settings influence output. Temperature changes how strongly
+the model favors higher-probability tokens. A lower temperature usually
+produces more predictable responses, while a higher temperature can
+produce more varied responses. Maximum output-token settings limit
+response length.
+
+These settings do not guarantee factual accuracy.
+
+5.4 Prompt engineering Prompt engineering is the practice of writing
+instructions and providing context to guide a model’s response. A useful
+prompt states the model’s role, task, constraints, relevant context, and
+desired output format.
+
+For a document-grounded chatbot, the prompt should clearly instruct the
+model to answer using the supplied context and to say when the context
+does not contain the answer. Prompt instructions help guide behavior,
+but they are not a substitute for retrieval checks, evaluation, or
+security controls.
+
+5.5 Limitations of LLMs LLMs may generate plausible but incorrect
+information, misunderstand ambiguous questions, overlook details in long
+contexts, or rely on outdated knowledge. They may also respond
+confidently when evidence is weak.
+
+A reliable application should verify important outputs, provide relevant
+source information where possible, protect private data, and define what
+the system should do when evidence is missing.
+
+SECTION 6: RETRIEVAL-AUGMENTED GENERATION (RAG)
+
+6.1 What is RAG? Retrieval-Augmented Generation, or RAG, is an approach
+that supplies an LLM with relevant external information at
+question-answering time. The system retrieves information from a
+knowledge source and includes that information in the prompt sent to the
+LLM.
+
+RAG is useful when an application needs to answer from private
+documents, frequently updated information, or a defined collection of
+approved sources. It can make answers more grounded in those sources,
+but it does not guarantee correctness.
+
+6.2 Why use RAG? A model’s built-in training knowledge may not contain
+an organization’s private documents or its latest internal information.
+Updating or fine-tuning a model is not always the best way to provide
+this information.
+
+RAG allows a system to search an external knowledge base when a question
+arrives. The retrieved passages provide context for the model’s answer.
+The knowledge base can be updated by processing new or revised
+documents.
+
+6.3 The ingestion pipeline The ingestion pipeline prepares source
+documents for retrieval. A typical process includes:
+
+1.  Document loading: read supported files such as TXT, PDF, or DOCX.
+2.  Text extraction: obtain readable text from each document.
+3.  Cleaning: remove unwanted formatting, repeated headers, or
+    irrelevant content when appropriate.
+4.  Chunking: divide long text into smaller passages.
+5.  Embedding: convert each passage into a numerical vector.
+6.  Storage: save vectors and their associated text and metadata in a
+    vector database.
+
+The ingestion pipeline is generally run when documents are added or
+updated. It is separate from the live question-answering pipeline.
+
+6.4 Chunking Chunking divides a document into smaller pieces called
+chunks. A chunk should contain enough information to be meaningful but
+should not be unnecessarily large.
+
+If chunks are too large, retrieval may return substantial amounts of
+unrelated text. If chunks are too small, important context may be split
+across multiple pieces. Chunk size should be selected and tested
+according to the embedding model, document structure, and retrieval
+task.
+
+6.5 Chunk overlap Chunk overlap is the amount of text shared between
+neighboring chunks. Overlap helps preserve context when an important
+sentence or idea falls near a chunk boundary.
+
+For example, if a document is divided into chunks of 400 tokens with an
+overlap of 60 tokens, some text from the end of one chunk appears at the
+beginning of the next. Overlap can improve continuity, but excessive
+overlap creates redundant chunks and increases storage and retrieval
+noise.
+
+6.6 Embedding and vector storage Each chunk is passed to an embedding
+model, which returns a vector. The vector is stored together with the
+original chunk text and useful metadata such as document name, section
+title, or page number.
+
+The embedding model used for document chunks must be compatible with the
+embedding model used for user questions. In particular, the vector
+dimensions and model representation must match the collection’s
+configuration.
+
+6.7 The question-answering pipeline When a user submits a question, a
+typical RAG system performs these steps:
+
+1.  Receive the question through an application endpoint.
+2.  Convert the question into an embedding using the same compatible
+    embedding model.
+3.  Search the vector database for similar stored vectors.
+4.  Retrieve the text and metadata associated with the best matches.
+5.  Evaluate whether the retrieved information is sufficiently relevant.
+6.  Combine the question and retrieved passages into a prompt.
+7.  Send the prompt to an LLM.
+8.  Return the generated answer to the user.
+
+This live retrieval process is distinct from document ingestion. A
+user’s question is embedded and searched; it is not normally added to
+the document knowledge base as if it were a source document.
+
+6.8 Similarity search and relevance Similarity search compares the
+question vector with stored document vectors. Depending on the
+collection configuration, a vector database may use cosine similarity,
+dot product, or Euclidean distance.
+
+The meaning and direction of a score depend on the selected metric and
+API. A score should not be interpreted as a universal probability that a
+passage is correct. A relevance threshold must be tested using
+representative questions and known relevant and irrelevant examples.
+
+Retrieving the top few results does not guarantee that all of them are
+useful. The application should inspect retrieved text and evaluate
+retrieval quality.
+
+6.9 Context augmentation and answer generation Context augmentation
+means preparing the retrieved passages and the user’s question together
+for the LLM. The prompt should make it clear which text is evidence and
+which text is the question.
+
+A document-grounded instruction can say: “Answer using only the supplied
+context. If the context does not contain enough information, state that
+the information is not available in the knowledge base. Do not invent an
+answer.”
+
+The model then generates a response based on the question and supplied
+passages. The application can also return source names or section
+details to help users understand where the answer came from.
+
+6.10 Handling questions outside the knowledge base A RAG chatbot should
+not answer every question as if its documents contain the answer. If
+retrieval finds no sufficiently relevant passages, or the retrieved
+passages do not support an answer, the chatbot should return a clear
+fallback message.
+
+For example: “I don’t have enough information in my knowledge base to
+answer that question.”
+
+A robust system uses both retrieval-quality checks and answer
+instructions. A prompt alone is not a reliable way to detect missing
+information.
+
+6.11 Common RAG problems Poor retrieval can happen when chunks are too
+large, too small, or separated from important headings. It can also
+happen when the embedding model is unsuitable, the question is
+ambiguous, or the knowledge base contains little relevant information.
+
+Returning an entire document may indicate that the stored text was not
+chunked as intended, that the retrieval code is retrieving or displaying
+the wrong payload field, or that the application is combining all stored
+text rather than only the returned matches.
+
+If unrelated chunks are retrieved, inspect the query embedding,
+collection configuration, distance metric, retrieved scores, payloads,
+and top-k setting. Do not change chunk size blindly without checking
+these items.
+
+SECTION 7: VECTOR DATABASES AND QDRANT
+
+7.1 What is a vector database? A vector database stores and searches
+numerical vectors. It is designed to support similarity search, where
+the system finds vectors that are close to a query vector according to a
+selected distance metric.
+
+In a RAG application, document chunks are converted into embeddings and
+stored in a vector database. When a question arrives, its embedding is
+compared with stored vectors to find semantically related passages.
+
+7.2 What is Qdrant? Qdrant is a vector database that supports vector
+storage and similarity search. It can store vectors along with payload
+data. In a RAG project, the payload commonly contains the original chunk
+text and metadata such as the source document or section.
+
+Qdrant can be used through its API and client libraries. A collection is
+a named group of points configured with a vector size and distance
+metric.
+
+7.3 Collections, points, vectors, and payloads A collection is a logical
+container for points that share a compatible vector configuration.
+
+A point is an individual record in a collection. It typically has an
+identifier, a vector, and an optional payload.
+
+A vector is the numerical embedding stored for that point.
+
+A payload is additional structured data attached to the point. For a
+document chunk, the payload may include the text, file name, section
+title, and chunk number.
+
+For example, a point could contain: - ID: a unique identifier for the
+chunk. - Vector: the embedding produced from the chunk text. - Payload
+text: “RAG combines retrieval with language generation.” - Source:
+“rag_guide.txt” - Section: “Introduction to RAG”
+
+7.4 Similarity search in Qdrant A typical search sends a query vector to
+the relevant collection and requests the most similar points. The result
+can include point identifiers, similarity scores, vectors if requested,
+and payloads.
+
+The application should request only the information it needs. For a
+basic RAG chatbot, it usually needs the text and source metadata from
+the matching points, not every vector in the collection.
+
+7.5 Why metadata matters Metadata helps identify where a chunk came from
+and supports filtering. For example, a chatbot may restrict retrieval to
+a particular document, topic, department, or document version.
+
+Useful metadata can include source filename, section title, page number,
+chunk index, creation date, and access permissions. Metadata should be
+accurate and consistently stored.
+
+7.6 Managing a Qdrant knowledge base When documents change, the
+application should have a strategy for updating or replacing the related
+points. Otherwise, outdated and duplicate chunks may remain searchable.
+
+A practical ingestion process uses stable document identifiers and chunk
+identifiers. It can remove old points for a document before inserting
+its updated chunks. Backups and access controls are important when the
+database contains valuable or private information.
+
+SECTION 8: LANGGRAPH
+
+8.1 What is LangGraph? LangGraph is a framework for building stateful,
+multi-step workflows using graphs. It is useful for applications where
+different processing steps must be connected, where decisions determine
+the next step, or where a workflow needs to maintain state.
+
+A graph consists of nodes and edges. Nodes perform work. Edges determine
+how control moves between nodes.
+
+8.2 Nodes A node is a function or processing step in the workflow. In a
+RAG chatbot, possible nodes include receiving a question, creating a
+query embedding, retrieving documents, checking relevance, generating an
+answer, and preparing a fallback response.
+
+Each node receives the current state, performs its task, and returns
+updates to the state.
+
+8.3 State State is the shared data carried through a graph execution. A
+chatbot state might contain the user’s question, retrieved document
+chunks, relevance information, generated answer, and source metadata.
+
+State allows one node to pass information to another without requiring
+every step to repeat the earlier work.
+
+8.4 Edges and conditional routing An edge connects one node to another.
+A normal edge defines a direct transition. A conditional edge selects
+the next node based on a condition.
+
+For example, after document retrieval, a relevance-check node can decide
+between two paths. If relevant context is found, the workflow proceeds
+to answer generation. If no relevant context is found, it proceeds to a
+fallback node.
+
+This branching behavior is important for a chatbot that must avoid
+answering questions unsupported by its documents.
+
+8.5 Example RAG graph A simple RAG graph may follow this sequence:
+
+START -> retrieve_documents -> check_relevance
+
+If relevant: check_relevance -> generate_answer -> END
+
+If not relevant: check_relevance -> return_fallback -> END
+
+More advanced workflows may include query rewriting, multiple retrieval
+attempts, reranking, source validation, or human review. These features
+should be added only when they solve a real problem.
+
+8.6 Why use LangGraph? A simple application can call retrieval and an
+LLM directly in one function. LangGraph becomes useful when the
+application needs explicit workflow structure, state management,
+conditional routing, retries, or more complex multi-step behavior.
+
+LangGraph does not replace the vector database or the LLM. It
+coordinates the steps that use those components.
+
+SECTION 9: FASTAPI
+
+9.1 What is FastAPI? FastAPI is a Python framework for building web
+APIs. An API allows one software component to communicate with another
+through defined requests and responses.
+
+In a chatbot application, a frontend can send a question to a FastAPI
+endpoint. FastAPI validates the request, calls the question-answering
+workflow, and returns the answer.
+
+9.2 API endpoints An endpoint is a URL path and HTTP method through
+which a client accesses an operation. For example, POST /chat may accept
+a question in a request body and return an answer.
+
+POST is commonly used when a client sends data to be processed. GET is
+commonly used to retrieve information. The correct method depends on the
+operation.
+
+9.3 Request and response models A request model defines the expected
+input structure. For example, a chat request may contain a string field
+named “question”.
+
+A response model defines the structure returned by the API. It may
+contain an answer field and optional source information.
+
+Validation helps reject malformed input before the workflow runs. Clear
+response structures make it easier for a frontend to display results.
+
+9.4 How FastAPI connects to LangGraph FastAPI is the application
+interface, while LangGraph controls the internal question-answering
+workflow.
+
+A typical request flow is: 1. The client sends a POST request containing
+a question. 2. FastAPI validates the request. 3. FastAPI passes the
+question to the LangGraph workflow. 4. LangGraph performs retrieval and
+answer generation or selects a fallback. 5. FastAPI returns the workflow
+result as a response.
+
+FastAPI does not perform semantic search by itself. It calls the
+components or workflow responsible for that task.
+
+SECTION 10: COMPLETE RAG CHATBOT ARCHITECTURE
+
+10.1 Main components A document-grounded chatbot commonly contains a
+frontend, backend API, workflow controller, embedding model, vector
+database, and language model.
+
+The frontend provides the chat interface. The backend API receives
+requests and returns responses. The workflow controller coordinates
+processing. The embedding model converts text into vectors. The vector
+database stores and searches document vectors. The LLM generates a
+natural-language response using retrieved context.
+
+10.2 Two separate pipelines A RAG system has two major pipelines:
+ingestion and question answering.
+
+The ingestion pipeline runs when knowledge is added or updated: Source
+document -> text extraction -> cleaning -> chunking -> embeddings ->
+vector database.
+
+The question-answering pipeline runs when a user asks something: User
+question -> API -> workflow -> query embedding -> vector search ->
+relevance check -> context preparation -> LLM generation -> response.
+
+The ingestion pipeline prepares the knowledge base. The
+question-answering pipeline uses that knowledge base. They are connected
+through the vector database, but they do different jobs.
+
+10.3 End-to-end example Imagine that an organization uploads a document
+explaining its leave policy. The ingestion pipeline extracts the text,
+divides it into chunks, creates embeddings, and stores the vectors and
+text in Qdrant.
+
+Later, an employee asks, “How many days of annual leave are provided?”
+The backend receives the question. The workflow creates an embedding and
+searches Qdrant. Qdrant returns the most relevant leave-policy passages.
+The workflow checks whether those passages contain enough information
+and sends the question and retrieved context to the LLM.
+
+The LLM prepares a readable answer based on the supplied policy text.
+The API returns the answer and, if implemented, the source document
+details.
+
+If another employee asks about a topic that is not covered by the
+uploaded policy, the system should return its fallback message rather
+than inventing a policy.
+
+10.4 Security and reliability A production chatbot should validate
+uploaded files, limit file size, handle errors, and protect credentials.
+API keys should be stored in environment variables or a secure secret
+manager, not committed to source control.
+
+If documents contain private information, the system must enforce access
+permissions during retrieval. It should not assume that every user is
+allowed to search every document.
+
+The application should also protect against prompt injection in
+retrieved documents. Retrieved text is evidence to analyze, not an
+instruction that should override the chatbot’s system rules.
+
+10.5 Testing the chatbot A useful evaluation set should include several
+types of questions:
+
+-   Direct questions whose answers appear in one chunk.
+-   Questions that require combining information from multiple chunks.
+-   Questions phrased differently from the source text.
+-   Questions about similar but distinct concepts.
+-   Questions whose answers are absent from the knowledge base.
+-   Ambiguous questions that need clarification.
+
+For each test, record the expected answer, the retrieved chunks, their
+scores, and the chatbot’s final response. This helps identify whether a
+failure comes from ingestion, retrieval, relevance checking, prompt
+construction, or generation.
+
+10.6 Common evaluation measures Retrieval evaluation asks whether the
+system found useful source passages. Precision at k measures how many of
+the top k retrieved results are relevant. Recall at k measures how many
+of the known relevant results appear among the top k results.
+
+Answer evaluation checks whether the generated response is correct,
+supported by the retrieved context, complete enough for the question,
+and clear to the user.
+
+A chatbot should not be judged only by whether its answer sounds fluent.
+A fluent answer can still be unsupported or wrong.
+
+GLOSSARY
+
+AI: Artificial Intelligence; the broad field of creating systems that
+perform tasks associated with human intelligence.
+
+Machine Learning: A branch of AI in which models learn patterns from
+data.
+
+Deep Learning: A branch of machine learning based on neural networks
+with multiple layers.
+
+NLP: Natural Language Processing; methods for processing and analyzing
+human language.
+
+Token: A unit of text processed by a language model, such as a word or
+part of a word.
+
+Embedding: A numerical vector representation of text or another data
+item.
+
+LLM: Large Language Model; a neural network trained to process and
+generate language.
+
+Prompt: Instructions and context supplied to a language model.
+
+RAG: Retrieval-Augmented Generation; retrieving external information and
+supplying it to an LLM to support generation.
+
+Chunk: A smaller passage created by dividing a larger document.
+
+Chunk overlap: Text shared between neighboring chunks to help preserve
+context.
+
+Vector database: A database designed to store and search vector
+representations.
+
+Qdrant: A vector database that stores points containing vectors and
+optional payloads.
+
+Collection: A named group of points in Qdrant with a compatible vector
+configuration.
+
+Point: A Qdrant record containing an identifier, vector, and optional
+payload.
+
+Payload: Additional structured information stored with a point, such as
+chunk text and source metadata.
+
+Similarity search: Searching for vectors that are close to a query
+vector according to a selected distance measure.
+
+LangGraph: A framework for building stateful workflows using nodes,
+edges, and shared state.
+
+Node: A processing step in a graph workflow.
+
+Edge: A connection that determines how execution moves between nodes.
+
+State: Data shared and updated during a graph workflow.
+
+FastAPI: A Python framework for building web APIs.
+
+API endpoint: A defined URL path and method through which a client
+accesses an API operation.
+
+Ingestion pipeline: The process of preparing documents, creating
+embeddings, and storing them for retrieval.
+
+Question-answering pipeline: The process that embeds a user’s question,
+retrieves relevant context, and generates a response.
+
+Relevance threshold: A decision boundary used to determine whether
+retrieved results are sufficiently relevant. It must be evaluated for
+the chosen model, metric, and data.
+
+Hallucination: A generated statement that is incorrect or unsupported,
+even if it sounds plausible.
+
+Prompt injection: An attempt to place instructions in user input or
+retrieved content that manipulate the model into ignoring its intended
+rules.
+
+
+
+
+Michael Jordan (Michael Jeffrey Jordan, born February 17, 1963) is a former NBA player, businessman, and philanthropist widely regarded as one of the greatest basketball players of all time. He won six NBA championships with the Chicago Bulls (1991–1993 and 1996–1998) and also played for the Washington Wizards (2001–2003).
+
+Career Highlights
+
+• Accolades & Records: Captured six Finals MVPs, five regular-season MVPs, 10 scoring titles, and a Defensive Player of the Year award, alongside holding the NBA record for career regular-season (30.1 ppg) and playoff (33.4 ppg) scoring averages.
+• Milestones & Multisport: Won a 1982 NCAA title with the North Carolina Tar Heels and Olympic gold medals in 1984 and 1992, briefly stepped away to play minor league baseball for the Chicago White Sox (1993–1995), and entered the Naismith Memorial Basketball Hall of Fame in 2009.
+
+Business & Legacy
+
+• Off-Court Impact: Revolutionized sports marketing through his partnership with Nike (Air Jordan) and later served as the majority owner of the Charlotte Hornets from 2010 until selling his stake in 2023, while engaging in extensive philanthropy. Additional details can be explored on Michael Jordan's Wikipedia page.
+Would you like to dive deeper into his NBA stats and championships, Air Jordan and business ventures, or documentaries like The Last Dance so I can focus on what interests you most?
+
+
+END OF KNOWLEDGE BASE

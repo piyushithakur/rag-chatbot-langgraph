@@ -1,0 +1,9 @@
+
+fastapi
+uvicorn
+langgraph
+groq
+qdrant-client
+sentence-transformers
+python-dotenv
+pydantic
